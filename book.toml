@@ -1,0 +1,19 @@
+[book]
+authors = ["Shailendra Kumar"]
+language = "en"
+multilingual = false
+src = "chapters"
+title = "Cloud Architecture Handbook"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "navy"
+preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/kshailen/cloud-architecture-handbook"
+edit-url-template = "https://github.com/kshailen/cloud-architecture-handbook/edit/main/{path}"
+
+[output.html.fold]
+enable = true
+level = 2
